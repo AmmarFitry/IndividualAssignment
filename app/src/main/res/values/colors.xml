@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="electric_blue">#007AFF</color>
+    <color name="electric_dark">#0056B3</color>
+    <color name="energy_green">#34C759</color>
+    <color name="bg_light">#F8F9FA</color>
+    <color name="text_dark">#1C1C1E</color>
+    <color name="text_muted">#8E8E93</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="error_red">#FF3B30</color>
+</resources>
